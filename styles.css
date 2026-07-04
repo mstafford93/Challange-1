@@ -14,7 +14,7 @@ nav {
     /*padding 1st value top, bottom, second value left, right*/
     z-index: 1000;
     /*placement ontop or bottom on other elements*/
-    background-color: rgb(67, 66, 68);
+    background-color: grey;
     box-shadow: 0 2px 10px rgba(56, 56, 56, 0.52);
     display: flex;
     justify-content: space-between;
@@ -57,8 +57,7 @@ nav a {
 
 nav a:hover {
     color: rgb(4, 146, 146);
-    border-bottom: 2px solid rgb(4, 146, 146);
-    /*Adds underline to links on hover */
+    
 
 }
 
@@ -82,38 +81,6 @@ section {
     align-items: center;
     height: 40vh;
     width: 100vw;
-}
-
-.footer-nav a{
-    text-decoration: none;
-    color: black;
-}
-
-.footer-logo {
-    border: 1px solid black;
-    border-radius: 50%;
-    background-color: aqua;
-    color: blue;
-    font-size: 10px;
-    font-family: "Pacifico", cursive;
-    font-weight: 400;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem;
-}
-
-footer .contact-logo {
-    display: flex;
-}
-
-.footer-socials i{
-    padding: 0.75rem;
-    background-color: whitesmoke;
-    color: black;
-    border-radius: 50%;
-    margin: 5px;
-    text-align: center;
-    vertical-align: middle;
 }
 
 
@@ -178,9 +145,9 @@ button:hover {
 
 /*Footer styles*/
 footer{
-    background-color: rgb(67, 66, 68);
+    background-color: grey;
     padding: 15px;
-    color: rgb(182, 213, 243);
+    color: rgb(166, 204, 243);
     text-align: center;
     line-height: 1.6;
     display: flex;
@@ -189,6 +156,7 @@ footer{
 
 .footer-text {
     margin: 0;
+    color: grey; /*Hides text*/
 }
 
 .footer-website-links {
@@ -217,12 +185,16 @@ footer{
     color: whitesmoke;
 }
 
-.footer-socials a{
-    padding: 5px;
-    margin-right: 0.25rem;
+.footer-socials ul {
+    list-style-type: none;
+}
+
+footer a {
+    text-decoration: none;
     color: rgb(182, 213, 243);
 }
 
-footer .social-hover-color:hover {
-    color: whitesmoke;
+footer i {
+    color: rgb(182, 213, 243); 
+    font-size: 1.25rem;
 }
